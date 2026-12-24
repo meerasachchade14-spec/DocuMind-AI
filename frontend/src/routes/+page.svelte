@@ -1,7 +1,7 @@
 
 <script>
-  import Topbar from '$lib/components/Topbar.svelte';
-  import DocumentPreview from '$lib/components/DocumentPreview.svelte';
+  import Topbar from '#lib/components/Topbar.svelte';
+  import DocumentPreview from '#lib/components/DocumentPreview.svelte';
 </script>
 
 <svelte:head>
