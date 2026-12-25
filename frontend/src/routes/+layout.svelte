@@ -15,17 +15,8 @@
   });
 </script>
 
-<svelte:head>
-  <meta name="theme-color" content="#f2f0e9" />
-</svelte:head>
-
 {#if showSplash}
-  <div class="fold-splash" aria-label="DocuMind introduction">
-    <div class="fold-top">
-      <span>DOCUMIND / DIGITAL KNOWLEDGE</span>
-      <span>AN EXPERIMENT IN UNDERSTANDING</span>
-    </div>
-
+  <div class="fold-splash">
     <div class="fold-stage">
       <div class="fold-paper">
         <div class="fold-panel panel-back"></div>
@@ -33,21 +24,14 @@
         <div class="fold-panel panel-right"></div>
 
         <div class="fold-panel panel-front">
-          <span class="fold-letter">D</span>
+          <div class="fold-letter">D.</div>
+        </div>
+
+        <div class="fold-brand">
+          <span class="fold-brand-name">DocuMind AI</span>
+          <span class="fold-brand-sub">A new way to read</span>
         </div>
       </div>
-    </div>
-
-    <div class="fold-brand">
-      <div class="fold-brand-name">documind<span>®</span></div>
-      <div class="fold-brand-sub">
-        A new perspective on knowledge
-      </div>
-    </div>
-
-    <div class="fold-bottom">
-      <span>READ / EXPLORE / DISCOVER</span>
-      <span>01 — 04</span>
     </div>
   </div>
 {/if}
