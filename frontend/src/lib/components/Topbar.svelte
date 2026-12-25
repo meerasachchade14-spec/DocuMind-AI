@@ -7,8 +7,11 @@
 
   <nav class="nav-links" aria-label="Main navigation">
     <a href="#discover">Discover</a>
-    <a href="#approach">Our approach</a>
-    <a href="#features">Capabilities</a>
+    <a href="#experience">Experience</a>
+    <a href="#approach">Approach</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#technology">Technology</a>
+    <a href="#contact">Contact</a>
   </nav>
 
   <div class="nav-actions">
