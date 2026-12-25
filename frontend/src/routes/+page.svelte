@@ -1,60 +1,21 @@
 
 <script>
-  import { onMount } from 'svelte';
   import Topbar from '#lib/components/Topbar.svelte';
   import DocumentPreview from '#lib/components/DocumentPreview.svelte';
-
-  let readingProgress = $state(0);
-
-  onMount(() => {
-    const updateProgress = () => {
-      const scrollableHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-
-      readingProgress = scrollableHeight > 0
-        ? Math.min(100, Math.max(0, (window.scrollY / scrollableHeight) * 100))
-        : 0;
-    };
-
-    updateProgress();
-
-    window.addEventListener('scroll', updateProgress, { passive: true });
-    window.addEventListener('resize', updateProgress);
-
-    return () => {
-      window.removeEventListener('scroll', updateProgress);
-      window.removeEventListener('resize', updateProgress);
-    };
-  });
 </script>
 
 <svelte:head>
   <title>DocuMind AI — Think. Read. Discover.</title>
   <meta
     name="description"
-    content="Explore, understand and interact with your documents through DocuMind AI, an intelligent document workspace."
+    content="Explore, understand and interact with your documents through DocuMind AI."
   />
-  <meta name="theme-color" content="#f2f0e9" />
 </svelte:head>
-
-<div
-  class="reading-progress"
-  role="progressbar"
-  aria-label="Page reading progress"
-  aria-valuemin="0"
-  aria-valuemax="100"
-  aria-valuenow={Math.round(readingProgress)}
->
-  <div
-    class="reading-progress-fill"
-    style={`--reading-progress: ${readingProgress}%`}
-  ></div>
-</div>
 
 <Topbar />
 
 <main>
-  <!-- 01 / HERO -->
+  <!-- HERO -->
   <section class="container hero" id="discover">
     <div class="hero-copy">
       <div class="hero-meta">
@@ -92,84 +53,86 @@
     <DocumentPreview />
   </section>
 
-  <!-- 02 / EXPERIENCE GALLERY -->
+  <!-- EXPERIENCE GALLERY -->
   <section class="gallery-section" id="experience">
-    <div class="gallery-heading">
-      <div>
-        <div class="eyebrow blue">A NEW PERSPECTIVE</div>
-        <h2>Knowledge, in a new light.</h2>
+    <div class="container">
+      <div class="gallery-heading">
+        <div>
+          <div class="eyebrow blue">A NEW PERSPECTIVE</div>
+          <h2>Knowledge, in a new light.</h2>
+        </div>
+        <p>EXPLORE / UNDERSTAND / CONNECT</p>
       </div>
-      <p>EXPLORE / UNDERSTAND / CONNECT</p>
-    </div>
 
-    <div class="gallery-track">
-      <article class="gallery-item">
-        <img
-          src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
-          alt="Open landscape representing exploration"
-          loading="lazy"
-        />
-        <div class="gallery-caption">
-          <span>Explore</span>
-          <span>01</span>
-        </div>
-      </article>
+      <div class="gallery-track">
+        <article class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+            alt="Open landscape"
+            loading="lazy"
+          />
+          <div class="gallery-caption">
+            <span>Explore</span>
+            <span>01</span>
+          </div>
+        </article>
 
-      <article class="gallery-item gallery-wide gallery-tall">
-        <img
-          src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900"
-          alt="Writing and research"
-          loading="lazy"
-        />
-        <div class="gallery-caption">
-          <span>Understand</span>
-          <span>02</span>
-        </div>
-      </article>
+        <article class="gallery-item gallery-wide gallery-tall">
+          <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900"
+            alt="Writing and research"
+            loading="lazy"
+          />
+          <div class="gallery-caption">
+            <span>Understand</span>
+            <span>02</span>
+          </div>
+        </article>
 
-      <article class="gallery-item">
-        <img
-          src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=800"
-          alt="Books and reading"
-          loading="lazy"
-        />
-        <div class="gallery-caption">
-          <span>Discover</span>
-          <span>03</span>
-        </div>
-      </article>
+        <article class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=800"
+            alt="Books and reading"
+            loading="lazy"
+          />
+          <div class="gallery-caption">
+            <span>Discover</span>
+            <span>03</span>
+          </div>
+        </article>
 
-      <article class="gallery-item gallery-wide">
-        <img
-          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
-          alt="Creative workspace"
-          loading="lazy"
-        />
-        <div class="gallery-caption">
-          <span>Create connections</span>
-          <span>04</span>
-        </div>
-      </article>
+        <article class="gallery-item gallery-wide">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+            alt="Creative workspace"
+            loading="lazy"
+          />
+          <div class="gallery-caption">
+            <span>Create connections</span>
+            <span>04</span>
+          </div>
+        </article>
 
-      <article class="gallery-item">
-        <img
-          src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=800"
-          alt="Books and knowledge"
-          loading="lazy"
-        />
-        <div class="gallery-caption">
-          <span>Keep learning</span>
-          <span>05</span>
-        </div>
-      </article>
+        <article class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=800"
+            alt="Books and knowledge"
+            loading="lazy"
+          />
+          <div class="gallery-caption">
+            <span>Keep learning</span>
+            <span>05</span>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- 03 / PHILOSOPHY -->
-  <section class="philosophy-section reveal-section" id="approach">
+  <!-- PHILOSOPHY -->
+  <section class="philosophy-section" id="approach">
     <div class="container">
       <div class="section-kicker">
-        <span>01 — THE PHILOSOPHY</span>
+        <span>THE IDEA</span>
         <span>BEYOND THE DOCUMENT</span>
       </div>
 
@@ -189,77 +152,65 @@
     </div>
   </section>
 
-  <!-- 04 / HOW IT WORKS -->
-  <section class="section workflow-section reveal-section" id="how-it-works">
+  <!-- HOW IT WORKS -->
+  <section class="section workflow-section" id="how-it-works">
     <div class="container">
       <div class="section-kicker">
-        <span>02 — THE PROCESS</span>
+        <span>HOW IT WORKS</span>
         <span>FROM FILE TO UNDERSTANDING</span>
       </div>
 
       <div class="workflow-intro">
         <h2 class="section-heading">
-          Four steps.<br />
+          Four simple steps.<br />
           A clearer picture.
         </h2>
 
         <p>
-          A straightforward journey from uploading a document
-          to finding the information that matters.
+          From uploading a document to finding the information
+          that matters, everything follows a simple journey.
         </p>
       </div>
 
       <div class="workflow-grid">
         <article class="workflow-step">
-          <div class="step-number">01 / UPLOAD</div>
           <div class="step-symbol">＋</div>
+          <span class="step-label">UPLOAD</span>
           <h3>Bring it in.</h3>
-          <p>
-            Upload your PDF or DOCX documents into your workspace.
-          </p>
+          <p>Upload your PDF or DOCX documents into your workspace.</p>
         </article>
 
         <article class="workflow-step">
-          <div class="step-number">02 / PROCESS</div>
           <div class="step-symbol">⌘</div>
+          <span class="step-label">PROCESS</span>
           <h3>Let AI explore.</h3>
-          <p>
-            Document content is extracted and prepared for intelligent retrieval.
-          </p>
+          <p>Document content is extracted and prepared for intelligent retrieval.</p>
         </article>
 
         <article class="workflow-step">
-          <div class="step-number">03 / INTERACT</div>
           <div class="step-symbol">✳</div>
+          <span class="step-label">INTERACT</span>
           <h3>Ask naturally.</h3>
-          <p>
-            Explore your document by asking questions about its content.
-          </p>
+          <p>Explore your document by asking questions about its content.</p>
         </article>
 
         <article class="workflow-step">
-          <div class="step-number">04 / DISCOVER</div>
           <div class="step-symbol">↗</div>
+          <span class="step-label">DISCOVER</span>
           <h3>Find meaning.</h3>
-          <p>
-            Get useful answers and make complex information easier to understand.
-          </p>
+          <p>Get useful answers and make complex information easier to understand.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 05 / CAPABILITIES -->
-  <section class="capabilities-section reveal-section" id="capabilities">
+  <!-- CAPABILITIES -->
+  <section class="capabilities-section" id="capabilities">
     <div class="container">
-      <div class="eyebrow blue">03 — CAPABILITIES</div>
+      <div class="eyebrow blue">WHAT YOU CAN DO</div>
 
       <div class="capabilities-heading">
-        <h2>
-          More than<br />
-          reading.
-        </h2>
-
+        <h2>More than<br />reading.</h2>
         <p>
           Designed to make your documents more accessible,
           understandable and useful.
@@ -284,7 +235,7 @@
         <article class="capability-row">
           <span class="capability-index">03</span>
           <h3>Contextual answers</h3>
-          <p>Find answers based on the information available in your documents.</p>
+          <p>Find answers based on information available in your documents.</p>
           <span class="capability-arrow">↗</span>
         </article>
 
@@ -305,12 +256,12 @@
     </div>
   </section>
 
-  <!-- 06 / DOCUMENT TRANSFORMATION -->
-  <section class="section transformation-section reveal-section" id="transformation">
+  <!-- DOCUMENT TRANSFORMATION -->
+  <section class="section transformation-section" id="transformation">
     <div class="container">
       <div class="section-kicker">
-        <span>04 — THE TRANSFORMATION</span>
         <span>FROM COMPLEXITY TO CLARITY</span>
+        <span>THE DOCUMENT TRANSFORMATION</span>
       </div>
 
       <div class="transformation-heading">
@@ -320,8 +271,8 @@
         </h2>
 
         <p>
-          A visual look at how dense document content can become
-          more approachable through structured insights.
+          See how dense document content can become more approachable
+          through structured insights.
         </p>
       </div>
 
@@ -329,7 +280,7 @@
         <article class="transform-panel">
           <div class="transform-label">
             <span>BEFORE</span>
-            <span>01 / RAW DOCUMENT</span>
+            <span>RAW DOCUMENT</span>
           </div>
 
           <h3 class="transform-document-title">
@@ -356,19 +307,15 @@
           </p>
         </article>
 
-        <div class="transform-arrow" aria-label="Transforms into">
-          →
-        </div>
+        <div class="transform-arrow" aria-label="Transforms into">→</div>
 
         <article class="transform-panel after">
           <div class="transform-label">
             <span>AFTER</span>
-            <span>02 / STRUCTURED INSIGHTS</span>
+            <span>STRUCTURED INSIGHTS</span>
           </div>
 
-          <h3 class="transform-document-title">
-            The essential ideas.
-          </h3>
+          <h3 class="transform-document-title">The essential ideas.</h3>
 
           <div>
             <span class="insight-tag">KEY INFORMATION</span>
@@ -385,7 +332,6 @@
           </div>
 
           <div class="sheet-rule"></div>
-
           <div class="transform-line"></div>
           <div class="transform-line"></div>
           <div class="transform-line"></div>
@@ -398,23 +344,21 @@
       </div>
 
       <p class="transformation-note">
-        *Illustrative before-and-after concept. The visual is not a live document-processing demonstration.
+        Illustrative before-and-after concept, not a live processing demonstration.
       </p>
     </div>
   </section>
 
-  <!-- 07 / WHO IT IS FOR -->
-  <section class="section audience-section reveal-section" id="audience">
+  <!-- WHO IT IS FOR -->
+  <section class="section audience-section" id="audience">
     <div class="container">
       <div class="section-kicker">
-        <span>05 — MADE FOR CURIOUS MINDS</span>
+        <span>MADE FOR CURIOUS MINDS</span>
         <span>KNOWLEDGE HAS NO BOUNDARIES</span>
       </div>
 
       <div class="audience-heading">
-        <h2 class="section-heading">
-          For every<br />kind of thinker.
-        </h2>
+        <h2 class="section-heading">For every<br />kind of thinker.</h2>
         <p class="section-description">
           Whether you are learning something new, researching an idea
           or working with complex information, DocuMind brings clarity
@@ -424,49 +368,37 @@
 
       <div class="audience-grid">
         <article class="audience-card">
-          <div class="audience-symbol">01</div>
+          <div class="audience-symbol">✳</div>
           <div>
             <h3>Students</h3>
-            <p>
-              Explore study materials, notes and academic documents
-              with a clearer perspective.
-            </p>
+            <p>Explore study materials, notes and academic documents with a clearer perspective.</p>
           </div>
           <span class="audience-index">LEARN / EXPLORE</span>
         </article>
 
         <article class="audience-card">
-          <div class="audience-symbol">02</div>
+          <div class="audience-symbol">⌕</div>
           <div>
             <h3>Researchers</h3>
-            <p>
-              Navigate research papers, reports and information
-              with more focused document exploration.
-            </p>
+            <p>Navigate research papers, reports and information with focused document exploration.</p>
           </div>
           <span class="audience-index">RESEARCH / ANALYSE</span>
         </article>
 
         <article class="audience-card">
-          <div class="audience-symbol">03</div>
+          <div class="audience-symbol">↗</div>
           <div>
             <h3>Professionals</h3>
-            <p>
-              Work through reports, business documents and
-              information more efficiently.
-            </p>
+            <p>Work through reports, business documents and information more efficiently.</p>
           </div>
           <span class="audience-index">WORK / UNDERSTAND</span>
         </article>
 
         <article class="audience-card">
-          <div class="audience-symbol">04</div>
+          <div class="audience-symbol">◎</div>
           <div>
             <h3>Readers</h3>
-            <p>
-              Discover new ideas and make complex reading
-              experiences easier to navigate.
-            </p>
+            <p>Discover new ideas and make complex reading experiences easier to navigate.</p>
           </div>
           <span class="audience-index">READ / DISCOVER</span>
         </article>
@@ -474,92 +406,14 @@
     </div>
   </section>
 
-  <!-- 08 / TECHNOLOGY -->
-  <section class="section technology-section reveal-section" id="technology">
-    <div class="container">
-      <div class="technology-layout">
-        <div class="technology-copy">
-          <div class="eyebrow blue">06 — BEHIND THE INTELLIGENCE</div>
-
-          <h2>
-            Thoughtful design.<br />
-            Intelligent engineering.
-          </h2>
-
-          <p>
-            DocuMind AI brings together document processing,
-            language models, semantic understanding and modern
-            web technologies to create an intelligent document experience.
-          </p>
-
-          <p>
-            From the interface to the retrieval pipeline, every
-            layer contributes to making information easier to explore.
-          </p>
-
-          <a href="/register" class="primary-btn">
-            Explore DocuMind <span>↗</span>
-          </a>
-        </div>
-
-        <div>
-          <div class="tech-stack">
-            <article class="tech-item">
-              <span>01 / BACKEND</span>
-              <h3>Python</h3>
-            </article>
-
-            <article class="tech-item">
-              <span>02 / API</span>
-              <h3>FastAPI</h3>
-            </article>
-
-            <article class="tech-item">
-              <span>03 / DATABASE</span>
-              <h3>MongoDB</h3>
-            </article>
-
-            <article class="tech-item">
-              <span>04 / AI</span>
-              <h3>Gemini API</h3>
-            </article>
-
-            <article class="tech-item">
-              <span>05 / RETRIEVAL</span>
-              <h3>Embeddings</h3>
-            </article>
-
-            <article class="tech-item">
-              <span>06 / FRONTEND</span>
-              <h3>SvelteKit</h3>
-            </article>
-          </div>
-
-          <p class="technology-footnote">
-            Technologies used in the DocuMind AI project.
-            The retrieval layer uses embeddings and vector-based search.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 09 / FAQ -->
-  <section class="section faq-section reveal-section" id="faq">
+  <!-- FAQ -->
+  <section class="section faq-section" id="faq">
     <div class="container">
       <div class="faq-layout">
         <div class="faq-intro">
-          <div class="eyebrow blue">07 — GOOD TO KNOW</div>
-
-          <h2>
-            A few things<br />
-            you might ask.
-          </h2>
-
-          <p>
-            Some useful details about DocuMind AI and
-            working with your documents.
-          </p>
+          <div class="eyebrow blue">GOOD TO KNOW</div>
+          <h2>A few things<br />you might ask.</h2>
+          <p>Some useful details about DocuMind AI and working with your documents.</p>
         </div>
 
         <div class="faq-list">
@@ -582,9 +436,8 @@
           <details>
             <summary>Can I ask questions about my documents?</summary>
             <div class="faq-answer">
-              Yes. The document conversation workflow is designed to let
-              users ask questions and retrieve relevant information from
-              their uploaded document content.
+              Yes. The document conversation workflow lets users ask questions
+              and retrieve relevant information from their uploaded document content.
             </div>
           </details>
 
@@ -619,10 +472,10 @@
   </section>
 </main>
 
-<!-- CONTACT + FOOTER -->
-<footer class="contact-section reveal-section" id="contact">
+<!-- CONTACT / FOOTER -->
+<footer class="contact-section" id="contact">
   <div class="container">
-    <div class="eyebrow blue">08 — CONTACT / CONNECT</div>
+    <div class="eyebrow">LET'S CONNECT</div>
 
     <h2 class="contact-heading">
       Have an idea?<br />
@@ -630,9 +483,8 @@
     </h2>
 
     <p class="contact-description">
-      DocuMind AI is a project built around making document
-      intelligence more approachable. For questions, collaboration
-      or simply connecting, find me here.
+      For questions, collaboration or simply connecting,
+      feel free to reach out.
     </p>
 
     <div class="contact-grid">
@@ -645,47 +497,33 @@
 
       <div class="contact-item">
         <span>GITHUB</span>
-        <a
-          href="https://github.com/meerasachchade14-spec"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://github.com/meerasachchade14-spec"
+          target="_blank" rel="noopener noreferrer">
           GitHub Profile ↗
         </a>
       </div>
 
       <div class="contact-item">
         <span>LINKEDIN</span>
-        <a
-          href="https://www.linkedin.com/in/meera-sachchade/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href="https://www.linkedin.com/in/meera-sachchade/"
+          target="_blank" rel="noopener noreferrer">
           LinkedIn Profile ↗
         </a>
       </div>
 
       <div class="contact-item">
         <span>PROJECT</span>
-        <a
-          href="https://github.com/meerasachchade14-spec/DocuMind-AI"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          DocuMind AI Repo ↗
+        <a href="https://github.com/meerasachchade14-spec/DocuMind-AI"
+          target="_blank" rel="noopener noreferrer">
+          DocuMind AI Repository ↗
         </a>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <a href="/" class="footer-brand">
-        DOCUMIND<span>.</span>
-      </a>
-
+      <a href="/" class="footer-brand">DOCUMIND<span>.</span></a>
       <span>Designed for curious minds.</span>
-
       <span>© 2026 DOCUMIND AI</span>
-
       <a href="#discover">Back to top ↑</a>
     </div>
   </div>
