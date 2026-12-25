@@ -13,6 +13,8 @@
 
   <div class="nav-actions">
     <a href="/login">Sign in</a>
-    <a href="/register" class="nav-cta">Get started <span>↗</span></a>
+    <a href="/register" class="nav-cta">
+      Get started <span>↗</span>
+    </a>
   </div>
 </header>

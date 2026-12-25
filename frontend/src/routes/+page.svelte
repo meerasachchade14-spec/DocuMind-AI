@@ -125,7 +125,10 @@
 
 <footer class="footer">
   <div class="container footer-inner">
-    <div class="footer-brand">DOCUMIND<span class="blue">.</span></div>
+    <div class="footer-brand">
+      DOCUMIND<span class="blue">.</span>
+    </div>
+
     <span>Designed for curious minds.</span>
     <span>© 2026 DocuMind AI</span>
   </div>

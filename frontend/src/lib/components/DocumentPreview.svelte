@@ -26,6 +26,7 @@
     <div class="sheet-rule"></div>
 
     <div class="eyebrow">Extract / Analyse / Understand</div>
+
     <div class="sheet-line medium"></div>
     <div class="sheet-line short"></div>
 
@@ -35,6 +36,8 @@
   <div class="floating-insight">
     <span>✳ INTELLIGENCE / 01</span>
     <h3>Find the meaning.</h3>
-    <p>From scattered information to structured understanding.</p>
+    <p>
+      From scattered information to structured understanding.
+    </p>
   </div>
 </div>

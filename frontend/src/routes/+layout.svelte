@@ -9,46 +9,46 @@
   onMount(() => {
     const timer = setTimeout(() => {
       showSplash = false;
-    }, 4000);
+    }, 4500);
 
     return () => clearTimeout(timer);
   });
 </script>
 
 <svelte:head>
-  <meta name="theme-color" content="#171717" />
+  <meta name="theme-color" content="#f2f0e9" />
 </svelte:head>
 
 {#if showSplash}
-  <div class="splash" aria-label="DocuMind introduction">
-    <div class="splash-top">
-      <span>Independent intelligence</span>
-      <span>Est. 2026 / Digital studio</span>
+  <div class="fold-splash" aria-label="DocuMind introduction">
+    <div class="fold-top">
+      <span>DOCUMIND / DIGITAL KNOWLEDGE</span>
+      <span>AN EXPERIMENT IN UNDERSTANDING</span>
     </div>
 
-    <div class="splash-center">
-      <div class="kinetic-line">
-        <span class="index">01</span>
-        <span>THINK.</span>
-      </div>
+    <div class="fold-stage">
+      <div class="fold-paper">
+        <div class="fold-panel panel-back"></div>
+        <div class="fold-panel panel-left"></div>
+        <div class="fold-panel panel-right"></div>
 
-      <div class="kinetic-line">
-        <span class="index">02</span>
-        <span>READ<span class="accent">.</span></span>
-      </div>
-
-      <div class="kinetic-line">
-        <span class="index">03</span>
-        <span class="accent">DISCOVER.</span>
+        <div class="fold-panel panel-front">
+          <span class="fold-letter">D</span>
+        </div>
       </div>
     </div>
 
-    <div class="splash-bottom">
-      <span>DOCUMIND AI</span>
-      <span>A new perspective on knowledge ↗</span>
+    <div class="fold-brand">
+      <div class="fold-brand-name">documind<span>®</span></div>
+      <div class="fold-brand-sub">
+        A new perspective on knowledge
+      </div>
     </div>
 
-    <div class="splash-progress"></div>
+    <div class="fold-bottom">
+      <span>READ / EXPLORE / DISCOVER</span>
+      <span>01 — 04</span>
+    </div>
   </div>
 {/if}
 
