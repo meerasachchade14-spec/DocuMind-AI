@@ -1,8 +1,4 @@
 
-<script>
-  let menuOpen = $state(false);
-</script>
-
 <header class="site-nav">
   <a href="/" class="brand-lockup">
     <span class="brand-mark">D.</span>
@@ -10,7 +6,8 @@
   </a>
 
   <nav class="nav-links">
-    <a href="#features">Explore</a>
+    <a href="#collection">Discover</a>
+    <a href="#gallery">Gallery</a>
     <a href="#about">About</a>
     <a href="/login">Sign in</a>
     <a href="/register" class="nav-cta">Get started ↗</a>
