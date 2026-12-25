@@ -155,52 +155,136 @@
   <!-- HOW IT WORKS -->
   <section class="section workflow-section" id="how-it-works">
     <div class="container">
-      <div class="section-kicker">
+
+      <div class="workflow-topline">
         <span>HOW IT WORKS</span>
         <span>FROM FILE TO UNDERSTANDING</span>
       </div>
 
       <div class="workflow-intro">
-        <h2 class="section-heading">
-          Four simple steps.<br />
-          A clearer picture.
-        </h2>
+        <div>
+          <div class="eyebrow blue">A SIMPLE PROCESS</div>
+          <h2 class="section-heading">
+            Four simple steps.<br />
+            <em>A clearer picture.</em>
+          </h2>
+        </div>
 
-        <p>
-          From uploading a document to finding the information
-          that matters, everything follows a simple journey.
+        <p class="workflow-description">
+          From the first upload to the final insight,
+          discover a more thoughtful way to work with information.
+          No complicated process. Just a clearer path to knowledge.
         </p>
       </div>
 
-      <div class="workflow-grid">
-        <article class="workflow-step">
-          <div class="step-symbol">＋</div>
-          <span class="step-label">UPLOAD</span>
-          <h3>Bring it in.</h3>
-          <p>Upload your PDF or DOCX documents into your workspace.</p>
-        </article>
+      <div class="workflow-visual">
 
-        <article class="workflow-step">
-          <div class="step-symbol">⌘</div>
-          <span class="step-label">PROCESS</span>
-          <h3>Let AI explore.</h3>
-          <p>Document content is extracted and prepared for intelligent retrieval.</p>
-        </article>
+        <div class="workflow-rail">
+          <span>YOUR DOCUMENT JOURNEY</span>
+          <span>01 — 04</span>
+        </div>
 
-        <article class="workflow-step">
-          <div class="step-symbol">✳</div>
-          <span class="step-label">INTERACT</span>
-          <h3>Ask naturally.</h3>
-          <p>Explore your document by asking questions about its content.</p>
-        </article>
+        <div class="workflow-steps">
 
-        <article class="workflow-step">
-          <div class="step-symbol">↗</div>
-          <span class="step-label">DISCOVER</span>
-          <h3>Find meaning.</h3>
-          <p>Get useful answers and make complex information easier to understand.</p>
-        </article>
+          <article class="workflow-step">
+            <div class="workflow-number">01</div>
+
+            <div class="workflow-icon upload-icon">
+              <span>＋</span>
+            </div>
+
+            <div class="workflow-step-content">
+              <span class="workflow-step-caption">THE BEGINNING</span>
+              <h3>Bring it in.</h3>
+              <p>
+                Upload your PDF or DOCX documents
+                and bring your information into one workspace.
+              </p>
+            </div>
+
+            <div class="workflow-step-foot">
+              <span>UPLOAD</span>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <div class="workflow-number">02</div>
+
+            <div class="workflow-icon process-icon">
+              <span>⌘</span>
+            </div>
+
+            <div class="workflow-step-content">
+              <span class="workflow-step-caption">BEHIND THE SCENES</span>
+              <h3>Let AI explore.</h3>
+              <p>
+                Document content is extracted, processed
+                and prepared for intelligent retrieval.
+              </p>
+            </div>
+
+            <div class="workflow-step-foot">
+              <span>PROCESS</span>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <div class="workflow-number">03</div>
+
+            <div class="workflow-icon interact-icon">
+              <span>✳</span>
+            </div>
+
+            <div class="workflow-step-content">
+              <span class="workflow-step-caption">YOUR CURIOSITY</span>
+              <h3>Ask naturally.</h3>
+              <p>
+                Start a conversation with your document.
+                Ask questions and explore its information.
+              </p>
+            </div>
+
+            <div class="workflow-step-foot">
+              <span>INTERACT</span>
+              <span>↗</span>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <div class="workflow-number">04</div>
+
+            <div class="workflow-icon discover-icon">
+              <span>↗</span>
+            </div>
+
+            <div class="workflow-step-content">
+              <span class="workflow-step-caption">THE OUTCOME</span>
+              <h3>Find meaning.</h3>
+              <p>
+                Get relevant answers, uncover useful insights
+                and make complex information easier to understand.
+              </p>
+            </div>
+
+            <div class="workflow-step-foot">
+              <span>DISCOVER</span>
+              <span>↗</span>
+            </div>
+          </article>
+
+        </div>
       </div>
+
+      <div class="workflow-endnote">
+        <span class="workflow-endnote-mark">✳</span>
+        <p>
+          From scattered information to a more connected understanding.
+        </p>
+        <span class="workflow-endnote-label">THINK / READ / DISCOVER</span>
+      </div>
+
     </div>
   </section>
 
@@ -497,24 +581,33 @@
 
       <div class="contact-item">
         <span>GITHUB</span>
-        <a href="https://github.com/meerasachchade14-spec"
-          target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://github.com/meerasachchade14-spec"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           GitHub Profile ↗
         </a>
       </div>
 
       <div class="contact-item">
         <span>LINKEDIN</span>
-        <a href="https://www.linkedin.com/in/meera-sachchade/"
-          target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://www.linkedin.com/in/meera-sachchade/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           LinkedIn Profile ↗
         </a>
       </div>
 
       <div class="contact-item">
         <span>PROJECT</span>
-        <a href="https://github.com/meerasachchade14-spec/DocuMind-AI"
-          target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://github.com/meerasachchade14-spec/DocuMind-AI"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           DocuMind AI Repository ↗
         </a>
       </div>
