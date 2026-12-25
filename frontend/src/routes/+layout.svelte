@@ -9,20 +9,46 @@
   onMount(() => {
     const timer = setTimeout(() => {
       showSplash = false;
-    }, 2600);
+    }, 4000);
 
     return () => clearTimeout(timer);
   });
 </script>
 
+<svelte:head>
+  <meta name="theme-color" content="#171717" />
+</svelte:head>
+
 {#if showSplash}
-  <div class="splash">
-    <div class="splash-content">
-      <div class="splash-mark">D</div>
-      <div class="splash-name">DocuMind<span> AI</span></div>
-      <div class="splash-caption">A new perspective on knowledge</div>
-      <div class="splash-line"></div>
+  <div class="splash" aria-label="DocuMind introduction">
+    <div class="splash-top">
+      <span>Independent intelligence</span>
+      <span>Est. 2026 / Digital studio</span>
     </div>
+
+    <div class="splash-center">
+      <div class="kinetic-line">
+        <span class="index">01</span>
+        <span>THINK.</span>
+      </div>
+
+      <div class="kinetic-line">
+        <span class="index">02</span>
+        <span>READ<span class="accent">.</span></span>
+      </div>
+
+      <div class="kinetic-line">
+        <span class="index">03</span>
+        <span class="accent">DISCOVER.</span>
+      </div>
+    </div>
+
+    <div class="splash-bottom">
+      <span>DOCUMIND AI</span>
+      <span>A new perspective on knowledge ↗</span>
+    </div>
+
+    <div class="splash-progress"></div>
   </div>
 {/if}
 

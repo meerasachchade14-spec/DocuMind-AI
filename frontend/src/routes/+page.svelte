@@ -5,10 +5,10 @@
 </script>
 
 <svelte:head>
-  <title>DocuMind AI — Find meaning in every document</title>
+  <title>DocuMind AI — Think. Read. Discover.</title>
   <meta
     name="description"
-    content="An intelligent workspace to understand, explore and interact with your documents."
+    content="A new way to explore, understand and interact with your documents using AI."
   />
 </svelte:head>
 
@@ -17,71 +17,106 @@
 <main>
   <section class="container hero" id="discover">
     <div class="hero-copy">
-      <div class="eyebrow">A more thoughtful way to work with information</div>
+      <div class="hero-meta">
+        <span class="meta-dot"></span>
+        <span>Document intelligence / Reimagined</span>
+      </div>
 
       <h1>
-        Read less.<br />
-        Understand<br />
-        <em>more.</em>
+        Think.<br />
+        <span class="second-line">Read.</span>
+        <em>Discover.</em>
       </h1>
 
       <p class="hero-description">
-        Your documents hold more than words. Discover insights,
-        ask meaningful questions and find clarity with DocuMind AI.
+        Your documents contain more than information.
+        Unlock their meaning, uncover hidden connections
+        and explore knowledge through a more intelligent experience.
       </p>
 
       <div class="hero-actions">
-        <a href="/register" class="primary-btn">Explore DocuMind ↗</a>
-        <a href="#features" class="text-btn">Discover more ↓</a>
+        <a href="/register" class="primary-btn">
+          Enter the workspace <span>↗</span>
+        </a>
+
+        <a href="#approach" class="secondary-link">
+          Explore the idea ↓
+        </a>
       </div>
 
-      <div class="hero-note">
-        YOUR KNOWLEDGE, REIMAGINED — ONE DOCUMENT AT A TIME.
+      <div class="hero-footnote">
+        A DIFFERENT WAY TO INTERACT WITH WHAT YOU KNOW.
       </div>
     </div>
 
     <DocumentPreview />
   </section>
 
-  <section class="section" id="about">
+  <section class="intro-section" id="approach">
     <div class="container">
-      <div class="eyebrow">Beyond the pages</div>
+      <div class="section-kicker">
+        <span>01 — THE IDEA</span>
+        <span>BEYOND THE DOCUMENT</span>
+      </div>
 
-      <h2 class="section-heading">
-        Information is everywhere.<br />
-        <span style="color: #b9785c">Understanding is everything.</span>
+      <h2 class="intro-title">
+        Don't just store<br />
+        information.<br />
+        <span>Make something of it.</span>
       </h2>
 
-      <p class="section-description">
-        DocuMind AI brings your documents into one intelligent space.
-        Explore content, uncover key information and interact with
-        your knowledge in a more natural way.
-      </p>
+      <div class="intro-bottom">
+        <p>
+          DocuMind AI transforms the way you work with information.
+          Bring documents into one intelligent space, ask questions
+          and discover insights without getting lost in pages.
+        </p>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="features">
+  <section class="features-section" id="features">
     <div class="container">
-      <div class="eyebrow">A new way to explore</div>
-      <h2 class="section-heading">Made for curious minds.</h2>
+      <div class="eyebrow blue">02 — CAPABILITIES</div>
+
+      <div class="features-heading">
+        <h2>
+          Less searching.<br />
+          More understanding.
+        </h2>
+
+        <p>
+          Three ways to turn your documents into
+          a more useful source of knowledge.
+        </p>
+      </div>
 
       <div class="feature-grid">
-        <article class="feature">
-          <div class="feature-number">01 / UNDERSTAND</div>
-          <h3>Read between the lines.</h3>
-          <p>Turn lengthy documents into clear summaries and useful insights.</p>
+        <article class="feature-card">
+          <div class="number">01 / ANALYSE</div>
+          <h3>See the bigger picture.</h3>
+          <p>
+            Explore document content through summaries
+            and structured key information.
+          </p>
         </article>
 
-        <article class="feature">
-          <div class="feature-number">02 / DISCOVER</div>
-          <h3>Ask better questions.</h3>
-          <p>Explore document content through an intelligent conversational experience.</p>
+        <article class="feature-card">
+          <div class="number">02 / INTERACT</div>
+          <h3>Ask. Explore. Understand.</h3>
+          <p>
+            Ask questions about your documents
+            and find relevant answers.
+          </p>
         </article>
 
-        <article class="feature">
-          <div class="feature-number">03 / REMEMBER</div>
-          <h3>Keep knowledge close.</h3>
-          <p>Build a more organised way to revisit and explore your documents.</p>
+        <article class="feature-card">
+          <div class="number">03 / CONNECT</div>
+          <h3>Keep knowledge connected.</h3>
+          <p>
+            Revisit your documents and build
+            a more organised knowledge workspace.
+          </p>
         </article>
       </div>
     </div>
@@ -89,9 +124,9 @@
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <span class="brand">documind<span>.</span></span>
-    <p>Thoughtful technology. Meaningful understanding.</p>
-    <p>© 2026 DocuMind AI</p>
+  <div class="container footer-inner">
+    <div class="footer-brand">DOCUMIND<span class="blue">.</span></div>
+    <span>Designed for curious minds.</span>
+    <span>© 2026 DocuMind AI</span>
   </div>
 </footer>

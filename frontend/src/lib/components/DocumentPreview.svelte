@@ -1,29 +1,40 @@
 
-<div class="preview-stage">
-  <div class="document-paper">
-    <div class="document-label">Document intelligence / 001</div>
+<div class="visual-wrap" aria-label="Illustration of an intelligent document">
+  <div class="visual-grid"></div>
 
-    <div class="document-title">
-      The art of<br />understanding<br />information.
+  <div class="visual-index">FIG. 001 / DOCUMENT STUDY</div>
+  <div class="visual-number">01</div>
+
+  <div class="paper-sheet">
+    <div class="sheet-top">
+      <span>DOCUMIND / RESEARCH</span>
+      <span>2026</span>
     </div>
 
-    <div class="document-rule"></div>
+    <div class="sheet-title">
+      Knowledge<br />
+      is a <em>structure.</em>
+    </div>
 
-    <div class="document-line"></div>
-    <div class="document-line medium"></div>
-    <div class="document-line"></div>
-    <div class="document-line short"></div>
+    <div class="sheet-rule"></div>
 
-    <div class="document-rule"></div>
+    <div class="sheet-line"></div>
+    <div class="sheet-line medium"></div>
+    <div class="sheet-line"></div>
+    <div class="sheet-line short"></div>
 
-    <div class="document-label">Key observations</div>
-    <div class="document-line medium"></div>
-    <div class="document-line short"></div>
+    <div class="sheet-rule"></div>
+
+    <div class="eyebrow">Extract / Analyse / Understand</div>
+    <div class="sheet-line medium"></div>
+    <div class="sheet-line short"></div>
+
+    <span class="sheet-stamp">AI ANALYSED ↗</span>
   </div>
 
-  <div class="insight-card">
-    <small>✳ AI insight</small>
-    <h3>Clarity, found.</h3>
-    <p>Complex information, transformed into meaningful understanding.</p>
+  <div class="floating-insight">
+    <span>✳ INTELLIGENCE / 01</span>
+    <h3>Find the meaning.</h3>
+    <p>From scattered information to structured understanding.</p>
   </div>
 </div>
